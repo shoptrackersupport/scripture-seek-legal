@@ -13,9 +13,9 @@
 .get p{margin:0;max-width:34em}
 </style>
 <script>
-// Sends each phone to its own store. IOS_URL becomes the app's App Store page once it is published.
+// Sends each phone to its own store.
 var PLAY_URL = "https://play.google.com/store/apps/details?id=com.tanucam.scriptureseek";
-var IOS_URL = "https://apps.apple.com/search?term=Scripture%20Seek%20Tanucam";
+var IOS_URL = "https://apps.apple.com/app/scripture-seek-daily-bible/id6840420024";
 var ua = navigator.userAgent || "";
 var isIOS = /iPhone|iPad|iPod/.test(ua) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
 var isAndroid = /Android/.test(ua);
@@ -34,7 +34,7 @@ if (isIOS) location.replace(IOS_URL); else if (isAndroid) location.replace(PLAY_
 <section class="get">
   <p>Read the whole Bible in a year, understand every verse, listen, reflect and play. Free, in 13 languages, no account needed.</p>
   <a class="btn" id="play" href="https://play.google.com/store/apps/details?id=com.tanucam.scriptureseek">Get it on Google Play</a>
-  <a class="btn alt" id="ios" href="https://apps.apple.com/search?term=Scripture%20Seek%20Tanucam">Download on the App Store</a>
+  <a class="btn alt" id="ios" href="https://apps.apple.com/app/scripture-seek-daily-bible/id6840420024">Download on the App Store</a>
   <script>document.getElementById("ios").href = IOS_URL; document.getElementById("play").href = PLAY_URL;</script>
 </section>
 </main>
